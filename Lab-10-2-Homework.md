@@ -1,0 +1,1 @@
+During this lab we used Static and RIP routing together aswell as VLAN connections. During this lab I struggled with connecting the RIP and Static connections but I was able to ping Static to Static and RIP to RIP. I messaged the group message regarding this and Joe said he would look at it
