@@ -1,0 +1,1 @@
+In this Lab we created a network and used Static routing to ping between computers in the network. In this lab I struggled with properly addressing the static routes and it ended up being because of the last octet not being 0. Instead of 0 it was one and it didnt allow for communication
